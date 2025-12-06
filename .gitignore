@@ -1,5 +1,4 @@
 .vercel
-.env
 node_modules
 *.lock
 .idea/
@@ -8,9 +7,12 @@ benchmarks
 vercel_token
 
 # IDE
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 *.code-workspace
 
 .vercel
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
